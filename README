@@ -1,0 +1,60 @@
+# TAing BIOR93 Applied Bioinformatics #
+
+# Final walk through of exercises
+# Uses the separate Rscripts for the plots
+# Students can use the output files provided in the outputs folder
+# in later analysis steps to circumvent downstream errors
+
+
+## Admixture plots
+# Test likelihood of K parameters
+# The script will run the admixture analysis for different values of K
+# (the number of ancestral populations) to evaluate the model fit for each K (from 2 to 5)
+# The likelihood values indicate how well the model fits the data for each value of K
+# A lower cross-validation (CV) error is better,
+# indicating a better model fit for the number of clusters (K)
+
+
+# Admixture code given in instructions has typos! See correction on Canvas!:
+for K in 2 3 4 5; \
+do admixture --cv ProjTaxa.bed $K | tee ProjTaxa${K}.out; done
+# --------- be patient here, go get coffee :) -----------
+# Now compare the estimates (lower is better!)
+grep -h CV ProjTaxa*.out
+# --> 
+# CV error (K=2): 1.01794
+# CV error (K=3): 1.12115
+# CV error (K=4): 1.08782
+# CV error (K=5): 1.32805
+# --> smallest, so best fit: K=2, so 2 clusters (probably K and Lesina)
+
+
+# R admixture barplot, from terminal (bash), could also have done nicer as loop
+Rscript plot_admixture.R ProjTaxa.2.Q
+# Then open from folder (should open it in Chrome or so), for me: Download to local machine
+# Do for rest of Cluster numbers
+# No .Q and .P for 1 cluster cause all would be put into this ONE cluster of course
+
+
+
+## Site mean depth plots
+Rscript plot_siteMeanDepth.R out.ldepth.mean
+# --> unfiltered: Outliers skrew the whole thing
+# --> filtered: Average of 9-something nicely visible
+
+
+
+## FST plot (Manhatten plot)
+Rscript plot_vcftools_FST.R FST_pop1pop2.weir.fst
+
+
+
+# FST mean across chroms
+Rscript plot-mean-fst.R FST_pop1pop2.weir.fst
+# --> high FST means pops are more differentiated
+# --> more high FSTs on Z chrom cause sex chrom (in birds)
+# and sex-linked selection often exhibits reduced recombination and stronger selection effects
+
+
+
+
