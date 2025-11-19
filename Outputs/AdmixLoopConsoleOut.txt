@@ -1,0 +1,205 @@
+# Output of:
+# for K in 2 3 4 5; \
+# do admixture --cv ProjTaxa.bed $K | tee ProjTaxa${K}.out; done
+
+****                   ADMIXTURE Version 1.3.0                  ****
+****                    Copyright 2008-2015                     ****
+****           David Alexander, Suyash Shringarpure,            ****
+****                John  Novembre, Ken Lange                   ****
+****                                                            ****
+****                 Please cite our paper!                     ****
+****   Information at www.genetics.ucla.edu/software/admixture  ****
+
+Cross-validation will be performed.  Folds=5.
+Random seed: 43
+Point estimation method: Block relaxation algorithm
+Convergence acceleration algorithm: QuasiNewton, 3 secant conditions
+Point estimation will terminate when objective function delta < 0.0001
+Estimation of standard errors disabled; will compute point estimates only.
+Size of G: 16x3640197
+Performing five EM steps to prime main algorithm
+1 (EM)  Elapsed: 3.846  Loglikelihood: -3.8451e+07      (delta): 5.86102e+07
+2 (EM)  Elapsed: 3.838  Loglikelihood: -3.60405e+07     (delta): 2.41047e+06
+3 (EM)  Elapsed: 3.835  Loglikelihood: -3.53231e+07     (delta): 717463
+4 (EM)  Elapsed: 3.868  Loglikelihood: -3.4923e+07      (delta): 400013
+5 (EM)  Elapsed: 3.869  Loglikelihood: -3.46358e+07     (delta): 287196
+Initial loglikelihood: -3.46358e+07
+Starting main algorithm
+1 (QN/Block)    Elapsed: 23.267 Loglikelihood: -3.22012e+07     (delta): 2.43468e+06
+2 (QN/Block)    Elapsed: 23.476 Loglikelihood: -3.16159e+07     (delta): 585288
+3 (QN/Block)    Elapsed: 28.536 Loglikelihood: -3.12549e+07     (delta): 360952
+4 (QN/Block)    Elapsed: 30.09  Loglikelihood: -3.10859e+07     (delta): 169027
+5 (QN/Block)    Elapsed: 27.119 Loglikelihood: -3.10509e+07     (delta): 35019.2
+6 (QN/Block)    Elapsed: 29.953 Loglikelihood: -3.10401e+07     (delta): 10729.1
+7 (QN/Block)    Elapsed: 29.013 Loglikelihood: -3.10389e+07     (delta): 1206.7
+8 (QN/Block)    Elapsed: 27.054 Loglikelihood: -3.10389e+07     (delta): 41.789
+9 (QN/Block)    Elapsed: 27.076 Loglikelihood: -3.10389e+07     (delta): 7.894
+10 (QN/Block)   Elapsed: 30.105 Loglikelihood: -3.10389e+07     (delta): 3.00443
+11 (QN/Block)   Elapsed: 30.099 Loglikelihood: -3.10389e+07     (delta): 0.15669
+12 (QN/Block)   Elapsed: 30.029 Loglikelihood: -3.10389e+07     (delta): 5.32344e-06
+Summary:
+Converged in 12 iterations (372.787 sec)
+Loglikelihood: -31038889.572454
+Fst divergences between estimated populations:
+        Pop0
+Pop0
+Pop1    0.325
+CV error (K=2): 1.01794
+Writing output files.
+****                   ADMIXTURE Version 1.3.0                  ****
+****                    Copyright 2008-2015                     ****
+****           David Alexander, Suyash Shringarpure,            ****
+****                John  Novembre, Ken Lange                   ****
+****                                                            ****
+****                 Please cite our paper!                     ****
+****   Information at www.genetics.ucla.edu/software/admixture  ****
+
+Cross-validation will be performed.  Folds=5.
+Random seed: 43
+Point estimation method: Block relaxation algorithm
+Convergence acceleration algorithm: QuasiNewton, 3 secant conditions
+Point estimation will terminate when objective function delta < 0.0001
+Estimation of standard errors disabled; will compute point estimates only.
+Size of G: 16x3640197
+Performing five EM steps to prime main algorithm
+1 (EM)  Elapsed: 6.003  Loglikelihood: -3.95709e+07     (delta): 5.11051e+07
+2 (EM)  Elapsed: 5.931  Loglikelihood: -3.70592e+07     (delta): 2.51172e+06
+3 (EM)  Elapsed: 5.933  Loglikelihood: -3.61129e+07     (delta): 946283
+4 (EM)  Elapsed: 5.936  Loglikelihood: -3.54462e+07     (delta): 666674
+5 (EM)  Elapsed: 5.941  Loglikelihood: -3.49247e+07     (delta): 521514
+Initial loglikelihood: -3.49247e+07
+Starting main algorithm
+1 (QN/Block)    Elapsed: 31.471 Loglikelihood: -2.90857e+07     (delta): 5.83898e+06
+2 (QN/Block)    Elapsed: 31.463 Loglikelihood: -2.59846e+07     (delta): 3.10114e+06
+3 (QN/Block)    Elapsed: 41.073 Loglikelihood: -2.48147e+07     (delta): 1.16982e+06
+4 (QN/Block)    Elapsed: 40.534 Loglikelihood: -2.42588e+07     (delta): 555932
+5 (QN/Block)    Elapsed: 40.471 Loglikelihood: -2.3912e+07      (delta): 346861
+6 (QN/Block)    Elapsed: 40.509 Loglikelihood: -2.3685e+07      (delta): 226925
+7 (QN/Block)    Elapsed: 36.974 Loglikelihood: -2.35841e+07     (delta): 100948
+8 (QN/Block)    Elapsed: 37.954 Loglikelihood: -2.35698e+07     (delta): 14255
+9 (QN/Block)    Elapsed: 40.469 Loglikelihood: -2.35639e+07     (delta): 5948.85
+10 (QN/Block)   Elapsed: 38.137 Loglikelihood: -2.35609e+07     (delta): 2956.12
+11 (QN/Block)   Elapsed: 39.145 Loglikelihood: -2.35606e+07     (delta): 333.647
+12 (QN/Block)   Elapsed: 36.936 Loglikelihood: -2.35606e+07     (delta): 20.5266
+13 (QN/Block)   Elapsed: 38.003 Loglikelihood: -2.35606e+07     (delta): 2.37436
+14 (QN/Block)   Elapsed: 39.232 Loglikelihood: -2.35606e+07     (delta): 0.282521
+15 (QN/Block)   Elapsed: 40.515 Loglikelihood: -2.35606e+07     (delta): 0.00287556
+16 (QN/Block)   Elapsed: 36.921 Loglikelihood: -2.35606e+07     (delta): -7.07805e-08
+17 (QN/Block)   Elapsed: 40.466 Loglikelihood: -2.35606e+07     (delta): 0
+Summary:
+Converged in 17 iterations (705.142 sec)
+Loglikelihood: -23560562.111338
+Fst divergences between estimated populations:
+        Pop0    Pop1
+Pop0
+Pop1    0.773
+Pop2    0.694   0.356
+CV error (K=3): 1.12115
+Writing output files.
+****                   ADMIXTURE Version 1.3.0                  ****
+****                    Copyright 2008-2015                     ****
+****           David Alexander, Suyash Shringarpure,            ****
+****                John  Novembre, Ken Lange                   ****
+****                                                            ****
+****                 Please cite our paper!                     ****
+****   Information at www.genetics.ucla.edu/software/admixture  ****
+
+Cross-validation will be performed.  Folds=5.
+Random seed: 43
+Point estimation method: Block relaxation algorithm
+Convergence acceleration algorithm: QuasiNewton, 3 secant conditions
+Point estimation will terminate when objective function delta < 0.0001
+Estimation of standard errors disabled; will compute point estimates only.
+Size of G: 16x3640197
+Performing five EM steps to prime main algorithm
+1 (EM)  Elapsed: 8.191  Loglikelihood: -3.90133e+07     (delta): 4.83986e+07
+2 (EM)  Elapsed: 8.196  Loglikelihood: -3.65273e+07     (delta): 2.48599e+06
+3 (EM)  Elapsed: 8.207  Loglikelihood: -3.55276e+07     (delta): 999686
+4 (EM)  Elapsed: 8.528  Loglikelihood: -3.46368e+07     (delta): 890862
+5 (EM)  Elapsed: 8.171  Loglikelihood: -3.36543e+07     (delta): 982501
+Initial loglikelihood: -3.36543e+07
+Starting main algorithm
+1 (QN/Block)    Elapsed: 43.365 Loglikelihood: -2.77798e+07     (delta): 5.87445e+06
+2 (QN/Block)    Elapsed: 43.28  Loglikelihood: -2.41891e+07     (delta): 3.59071e+06
+3 (QN/Block)    Elapsed: 52.409 Loglikelihood: -2.32126e+07     (delta): 976495
+4 (QN/Block)    Elapsed: 53.945 Loglikelihood: -2.23166e+07     (delta): 896059
+5 (QN/Block)    Elapsed: 49.769 Loglikelihood: -2.175e+07       (delta): 566525
+6 (QN/Block)    Elapsed: 53.693 Loglikelihood: -2.14985e+07     (delta): 251582
+7 (QN/Block)    Elapsed: 49.686 Loglikelihood: -2.14122e+07     (delta): 86277.2
+8 (QN/Block)    Elapsed: 53.745 Loglikelihood: -2.13845e+07     (delta): 27691
+9 (QN/Block)    Elapsed: 53.747 Loglikelihood: -2.13773e+07     (delta): 7149.01
+10 (QN/Block)   Elapsed: 49.69  Loglikelihood: -2.13752e+07     (delta): 2084.22
+11 (QN/Block)   Elapsed: 49.676 Loglikelihood: -2.13749e+07     (delta): 381.353
+12 (QN/Block)   Elapsed: 49.689 Loglikelihood: -2.13748e+07     (delta): 73.6142
+13 (QN/Block)   Elapsed: 53.685 Loglikelihood: -2.13748e+07     (delta): 9.45328
+14 (QN/Block)   Elapsed: 53.706 Loglikelihood: -2.13748e+07     (delta): 0.164563
+15 (QN/Block)   Elapsed: 52.24  Loglikelihood: -2.13748e+07     (delta): 0.696396
+16 (QN/Block)   Elapsed: 50.891 Loglikelihood: -2.13748e+07     (delta): -3.7998e-07
+17 (QN/Block)   Elapsed: 53.557 Loglikelihood: -2.13748e+07     (delta): 0.693046
+18 (QN/Block)   Elapsed: 49.493 Loglikelihood: -2.13748e+07     (delta): 1.69077
+19 (QN/Block)   Elapsed: 53.571 Loglikelihood: -2.13748e+07     (delta): 1.63913e-07
+Summary:
+Converged in 19 iterations (1042.48 sec)
+Loglikelihood: -21374781.824548
+Fst divergences between estimated populations:
+        Pop0    Pop1    Pop2
+Pop0
+Pop1    0.714
+Pop2    0.706   0.188
+Pop3    0.771   0.392   0.306
+CV error (K=4): 1.08782
+Writing output files.
+****                   ADMIXTURE Version 1.3.0                  ****
+****                    Copyright 2008-2015                     ****
+****           David Alexander, Suyash Shringarpure,            ****
+****                John  Novembre, Ken Lange                   ****
+****                                                            ****
+****                 Please cite our paper!                     ****
+****   Information at www.genetics.ucla.edu/software/admixture  ****
+
+Cross-validation will be performed.  Folds=5.
+Random seed: 43
+Point estimation method: Block relaxation algorithm
+Convergence acceleration algorithm: QuasiNewton, 3 secant conditions
+Point estimation will terminate when objective function delta < 0.0001
+Estimation of standard errors disabled; will compute point estimates only.
+Size of G: 16x3640197
+Performing five EM steps to prime main algorithm
+1 (EM)  Elapsed: 11.113 Loglikelihood: -3.95825e+07     (delta): 4.59912e+07
+2 (EM)  Elapsed: 10.584 Loglikelihood: -3.68673e+07     (delta): 2.7152e+06
+3 (EM)  Elapsed: 10.579 Loglikelihood: -3.57185e+07     (delta): 1.1488e+06
+4 (EM)  Elapsed: 10.578 Loglikelihood: -3.46665e+07     (delta): 1.05199e+06
+5 (EM)  Elapsed: 10.616 Loglikelihood: -3.35752e+07     (delta): 1.09135e+06
+Initial loglikelihood: -3.35752e+07
+Starting main algorithm
+1 (QN/Block)    Elapsed: 54.706 Loglikelihood: -2.61515e+07     (delta): 7.42371e+06
+2 (QN/Block)    Elapsed: 54.831 Loglikelihood: -2.32289e+07     (delta): 2.92252e+06
+3 (QN/Block)    Elapsed: 62.732 Loglikelihood: -2.21376e+07     (delta): 1.09134e+06
+4 (QN/Block)    Elapsed: 67.238 Loglikelihood: -2.14029e+07     (delta): 734690
+5 (QN/Block)    Elapsed: 66.911 Loglikelihood: -2.09654e+07     (delta): 437459
+6 (QN/Block)    Elapsed: 62.445 Loglikelihood: -2.07292e+07     (delta): 236264
+7 (QN/Block)    Elapsed: 62.152 Loglikelihood: -2.06658e+07     (delta): 63372.3
+8 (QN/Block)    Elapsed: 62.223 Loglikelihood: -2.06493e+07     (delta): 16489.7
+9 (QN/Block)    Elapsed: 67.002 Loglikelihood: -2.06414e+07     (delta): 7911.45
+10 (QN/Block)   Elapsed: 63.72  Loglikelihood: -2.0614e+07      (delta): 27445
+11 (QN/Block)   Elapsed: 66.942 Loglikelihood: -2.06017e+07     (delta): 12267.7
+12 (QN/Block)   Elapsed: 62.381 Loglikelihood: -2.06004e+07     (delta): 1280.11
+13 (QN/Block)   Elapsed: 62.405 Loglikelihood: -2.06003e+07     (delta): 94.7306
+14 (QN/Block)   Elapsed: 62.477 Loglikelihood: -2.06003e+07     (delta): 40.3138
+15 (QN/Block)   Elapsed: 62.368 Loglikelihood: -2.06003e+07     (delta): -7.36989
+16 (QN/Block)   Elapsed: 62.439 Loglikelihood: -2.06003e+07     (delta): 7.96394
+17 (QN/Block)   Elapsed: 66.954 Loglikelihood: -2.06003e+07     (delta): 0.000851016
+18 (QN/Block)   Elapsed: 67.06  Loglikelihood: -2.06003e+07     (delta): 5.51421
+19 (QN/Block)   Elapsed: 62.375 Loglikelihood: -2.06003e+07     (delta): 1.3411e-07
+Summary:
+Converged in 19 iterations (1287.75 sec)
+Loglikelihood: -20600272.942735
+Fst divergences between estimated populations:
+        Pop0    Pop1    Pop2    Pop3
+Pop0
+Pop1    0.785
+Pop2    0.414   0.714
+Pop3    0.255   0.806   0.445
+Pop4    0.329   0.705   0.186   0.368
+CV error (K=5): 1.32805
+Writing output files.
